@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Immich</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form id="form" novalidate>
+      <label for="url" data-i18n="url">Server-Adresse</label>
+      <input id="url" type="text" inputmode="url" placeholder="https://fotos.example.org" autofocus spellcheck="false" />
+
+      <label for="auth" data-i18n="auth">Anmelde-Server (optional)</label>
+      <input id="auth" type="text" inputmode="url" spellcheck="false" />
+      <p class="hint" data-i18n="authHint"></p>
+
+      <label class="check">
+        <input id="autostart" type="checkbox" />
+        <span data-i18n="autostart"></span>
+      </label>
+
+      <p id="status" role="status"></p>
+
+      <div class="buttons">
+        <button id="test" type="button" data-i18n="test"></button>
+        <button id="save" type="submit" data-i18n="save"></button>
+      </div>
+    </form>
+    <script src="settings.js"></script>
+  </body>
+</html>

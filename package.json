@@ -1,0 +1,13 @@
+{
+  "name": "immich-app",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/downloads.test.mjs tests/contextmenu.test.mjs tests/build.test.mjs && cargo test --manifest-path src-tauri/Cargo.toml -p immich-core",
+    "build": "node scripts/build.mjs",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.6"
+  }
+}

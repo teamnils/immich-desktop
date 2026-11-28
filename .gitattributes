@@ -1,0 +1,6 @@
+* text=auto
+# cmd.exe needs CRLF
+*.bat text eol=crlf
+*.png binary
+*.ico binary
+*.icns binary

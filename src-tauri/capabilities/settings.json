@@ -1,0 +1,6 @@
+{
+  "identifier": "settings",
+  "description": "Only the bundled settings window may call the app commands.",
+  "windows": ["settings"],
+  "permissions": ["allow-get-settings", "allow-test-connection", "allow-save"]
+}
